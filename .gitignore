@@ -1,0 +1,83 @@
+# Dependencies & PnP (mọi challenge)
+**/node_modules
+**/.pnp
+**/.pnp.*
+
+# Yarn Berry / Yarn 4 (mọi challenge)
+**/.yarn/*
+!**/.yarn/patches
+!**/.yarn/plugins
+!**/.yarn/releases
+!**/.yarn/sdks
+!**/.yarn/versions
+**/.yarn/cache
+**/.yarn/unplugged
+**/.yarn/build-state.yml
+**/.yarn/install-state.gz
+
+# Smart contracts: Hardhat & Foundry (mọi challenge)
+**/packages/hardhat/cache
+**/packages/hardhat/artifacts
+**/packages/hardhat/typechain-types
+**/packages/hardhat/types
+**/packages/hardhat/coverage
+**/packages/hardhat/coverage.json
+**/packages/foundry/cache
+**/packages/foundry/out
+**/packages/foundry/cache_forge
+
+# Frontend: Next.js & Vercel (mọi challenge)
+**/packages/nextjs/.next
+**/packages/nextjs/out
+**/packages/nextjs/build
+**/.vercel
+**/.turbo
+**/*.tsbuildinfo
+**/next-env.d.ts
+
+# Environment & secrets (bảo vệ mọi challenge, vẫn giữ .env.example)
+**/.env
+**/.env.*
+!**/.env.example
+**/packages/hardhat/.env
+**/packages/hardhat/.env.*
+!**/packages/hardhat/.env.example
+**/packages/foundry/.env
+**/packages/foundry/.env.*
+!**/packages/foundry/.env.example
+**/packages/nextjs/.env
+**/packages/nextjs/.env.*
+!**/packages/nextjs/.env.example
+**/mnemonic.txt
+**/*.encryptedKey.json
+
+# AI assistants & local tooling (mọi challenge)
+**/.ai
+**/.claude
+**/.cursor
+**/.cursorignore
+**/.cursorrules
+**/.windsurf
+**/.aider*
+**/.continue
+
+# Git & GitHub metadata trong các thư mục con
+**/.github
+**/.git
+
+# Editors & OS (mọi challenge)
+**/.vscode
+**/.idea
+**/*.swp
+**/*.swo
+**/.DS_Store
+**/Thumbs.db
+
+# Logs, cache & build artifacts khác (mọi challenge)
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/.eslintcache
+**/dist
+**/coverage
