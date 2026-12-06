@@ -81,3 +81,17 @@
 **/.eslintcache
 **/dist
 **/coverage
+
+# AI assistants, agents & MCP (mọi challenge)
+**/.agents
+**/.opencode
+**/.mcp.json
+**/AGENTS.md
+**/CLAUDE.md
+**/opencode.json
+
+
+**/.husky
+**/.lintstagedrc.js
+**/CONTRIBUTING.md
+**/LICENCE
