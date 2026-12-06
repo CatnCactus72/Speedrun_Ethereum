@@ -90,7 +90,7 @@
 **/CLAUDE.md
 **/opencode.json
 
-
+# Husky, lint-staged & các file thừa của template
 **/.husky
 **/.lintstagedrc.js
 **/CONTRIBUTING.md
